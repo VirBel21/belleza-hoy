@@ -1,9 +1,9 @@
 {
   "meta": {
-    "actualizado": "2026-12-19T13:25:00+01:00",
+    "actualizado": "2026-12-21T09:25:00+01:00",
     "ejemplo": false,
     "umbral_flash": 30,
-    "nota": "Actualizado 19/12/2026 (13:25 CET). Flash de Druni: 15 fichas verificadas (JSON-LD, 'SOLO HOY'; 9 productos sin JSON-LD legible omitidos). Flash de Primor: 9 productos con precio del listado (ficha no leída). Perfumes, comparadores, kbeauty, virales y moda: sin releer hoy. Halloween finalizada (31/10/2026)."
+    "nota": "Actualizado 21/12/2026 (09:25 CET). Flash de Druni: 15 fichas releídas hoy (JSON-LD, 'SOLO HOY', precios sin cambios). Flash de Primor: 5 productos no perfume con descuento ≥40 % verificados en su ficha; el resto del listado (sin precio de ficha coincidente) no se publica. Moda (Zara, Mango, Bershka, H&M), perfumes, comparadores, kbeauty y virales: sin releer hoy; se conservan los datos anteriores. Halloween finalizada (31/10/2026)."
   },
   "productos": [
     {
@@ -17,17 +17,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/set-volumen-extremo-mascara-pestanas-regalo-delineador-estee-lauder",
       "imagen": "https://www.druni.es/media/catalog/product/2/7/2786019.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "maquillaje",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -51,17 +51,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/estuche-hypnose-drama-lancome-mascara-pestanas-cepillo-curvilineo",
       "imagen": "https://www.druni.es/media/catalog/product/3/7/3707088.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "maquillaje",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -85,17 +85,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/set-chubby-claudia-arenas-pinks-clinique-labios-mejillas",
       "imagen": "https://www.druni.es/media/catalog/product/3/8/3801383.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "maquillaje",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -114,17 +114,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/estuche-terra-abronzante-09-kabuki-bru-collistar-polvos-bronceadores",
       "imagen": "https://www.druni.es/media/catalog/product/3/7/3730534.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "maquillaje",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -148,17 +148,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/set-minis-mvps-clinique-set-imprescindibles-mini",
       "imagen": "https://www.druni.es/media/catalog/product/3/8/3801617.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "maquillaje",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -177,17 +177,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/set-let-it-grow-lash-duo-uklash-estuche-cuidado-pestanas",
       "imagen": "https://www.druni.es/media/catalog/product/3/8/3801234.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "maquillaje",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -206,17 +206,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/set-vitaceric-dr-irena-eris-tratamiento-revitalizante-nutritivo",
       "imagen": "https://www.druni.es/media/catalog/product/3/0/3000134.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -240,17 +240,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/vitaceric-revitalizing-moisturizing-day-cream-spf-15-dr-irena-eris-crema-revitalizante-e-hidratante-de-dia",
       "imagen": "https://www.druni.es/media/catalog/product/3/0/3000071.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -274,17 +274,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/volumeric-volume-filler-eye-cream-dr-irena-eris-crema-rellenadora-contorno-ojos",
       "imagen": "https://www.druni.es/media/catalog/product/3/0/3000095.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -308,23 +308,28 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/estuche-golden-lift-new-lancaster-rutina-facial-antiedad",
       "imagen": "https://www.druni.es/media/catalog/product/5/0/5022377.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
           "precio": 49.95
         }
-      ]
+      ],
+      "valoracion": {
+        "nota": 3.0,
+        "n": 1,
+        "fuente": "Druni"
+      }
     },
     {
       "id": "druni-flash-estee-lauder-estuche-revitalizing-supreme",
@@ -337,17 +342,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/estuche-all-day-glow-estee-lauder-rutina-revitalizante",
       "imagen": "https://www.druni.es/media/catalog/product/1/7/1787000.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -371,17 +376,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/waterlover-hyd-sunmilk-biotherm-leche-solar-spf-50",
       "imagen": "https://www.druni.es/media/catalog/product/1/7/1738149.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -405,17 +410,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/set-trial-algorithm-dr-irena-eris-tratamiento-antiarrugas",
       "imagen": "https://www.druni.es/media/catalog/product/5/0/5023171.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -434,17 +439,17 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/terre-bronzante-absolu-orlane-set-polvos-bronceadores-brocha",
       "imagen": "https://www.druni.es/media/catalog/product/6/0/6000156.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "maquillaje",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
@@ -468,282 +473,21 @@
       "descuento_pct": null,
       "enlace": "https://www.druni.es/hydraplay-daily-defense-nourishing-fluid-broad-spectrum-spf-40-elizabeth-arden",
       "imagen": "https://www.druni.es/media/catalog/product/5/0/5022632.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
       "disponibilidad": "disponible",
       "categoria": "cuidado-piel",
       "tipo": "flash",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Precio de la ficha de Druni (JSON-LD, 19/12/2026); precio anterior del listado.",
-      "fecha_limite": "2026-12-19",
+      "ventaja": "Precio de la ficha de Druni (JSON-LD, 20/12/2026); precio anterior del listado.",
+      "fecha_limite": "2026-12-21",
       "precio_desde": false,
       "ejemplo": false,
-      "mostrada_antes": false,
+      "mostrada_antes": true,
       "historial": [
         {
           "fecha": "2026-12-19",
           "precio": 19.95
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-biotherm-blue-pro-retinol",
-      "producto": "Blue Pro-Retinol Crema Multi-Correctora",
-      "marca": "BIOTHERM",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 38.94,
-      "precio_anterior": 92.0,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/biotherm-blue-pro-retinol-crema-multi-correctora-106332.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3614273262484_1_c180.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "cuidado-piel",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 38.94
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-sisley-phyto-hydra-teint",
-      "producto": "Phyto Hydra Teint Hidratante con Color Embellecedor",
-      "marca": "SISLEY",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 49.9,
-      "precio_anterior": 113.0,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/sisley-phyto-hydra-teint-hidratante-con-color-embellecedor-109356.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/0/M/0MR18114_1_737c.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "maquillaje",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 49.9
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-clarins-locion-tonica-calmante",
-      "producto": "Loción Tónica Calmante (piel muy seca o sensible)",
-      "marca": "CLARINS",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 21.9,
-      "precio_anterior": 46.5,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/clarins-locion-tonica-calmante-piel-muy-seca-o-piel-sensible-107963.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3666057216879_b244.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "cuidado-piel",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 21.9
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-lancome-set-hypnose-drama",
-      "producto": "Set de Regalo Rutina de Pestañas Hypnôse Drama (edición limitada)",
-      "marca": "LANCÔME",
-      "formato": "Set regalo",
-      "tienda": "Primor",
-      "precio_actual": 21.9,
-      "precio_anterior": 46.0,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/lancome-set-de-regalo-rutina-de-pestanas-hypnose-drama-edicion-limitada-154344.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3614274985948_1_e2dd.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "maquillaje",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 21.9
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-biotherm-waterlover-hyd",
-      "producto": "Waterlover Hyd Protector Solar",
-      "marca": "BIOTHERM",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 17.9,
-      "precio_anterior": 37.0,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/biotherm-waterlover-hyd-protector-solar-112968.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/0/T/0TS03436_1_2085.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "cuidado-piel",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 17.9
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-estee-lauder-double-wear-mini",
-      "producto": "Double Wear Base de Maquillaje Mini Stay-in-Place SPF 10",
-      "marca": "ESTÉE LAUDER",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 13.9,
-      "precio_anterior": 29.0,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/estee-lauder-double-wear-base-maquillaje-mini-stay-in-place-larga-duracion-spf-10-155813.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/8/8/887167822290_1_c825.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "maquillaje",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 13.9
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-elizabeth-arden-hydraplay-spf40",
-      "producto": "Protector Solar Facial Eight Hour HydraPlay SPF40",
-      "marca": "ELIZABETH ARDEN",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 19.9,
-      "precio_anterior": 40.0,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/elizabeth-arden-protector-solar-facial-eight-hour-hydraplay-spf40-128627.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/0/8/085805580483_1_f3b5.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "cuidado-piel",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 19.9
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-clinique-antiblemish-base",
-      "producto": "Anti-blemish Solutions Base de Maquillaje Anti Imperfecciones",
-      "marca": "CLINIQUE",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 23.9,
-      "precio_anterior": 46.0,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/clinique-base-de-maquillaje-antiblemish-solutions-para-piel-con-granos-110072.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/1/9/192333175439_1_c386.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "maquillaje",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 23.9
-        }
-      ]
-    },
-    {
-      "id": "primor-flash-clarins-soothing-toning-lotion",
-      "producto": "Soothing Toning Lotion (piel muy seca o sensible)",
-      "marca": "CLARINS",
-      "formato": "ver ficha",
-      "tienda": "Primor",
-      "precio_actual": 17.9,
-      "precio_anterior": 33.5,
-      "descuento_pct": null,
-      "enlace": "https://www.primor.eu/es_es/clarins-soothing-toning-lotion-locion-reconfortante-piel-muy-seca-o-sensible-28140.html",
-      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/0/T/0TF19306_1_fee9.jpg",
-      "fecha_verificacion": "2026-12-19T13:25:00+01:00",
-      "disponibilidad": "disponible",
-      "categoria": "cuidado-piel",
-      "tipo": "flash",
-      "grupo": null,
-      "motivo": null,
-      "ventaja": "Precio del listado de ofertas flash de Primor (19/12/2026), con «Añadir al carrito»; ficha no leída.",
-      "fecha_limite": "2026-12-19",
-      "precio_desde": false,
-      "ejemplo": false,
-      "mostrada_antes": false,
-      "historial": [
-        {
-          "fecha": "2026-12-19",
-          "precio": 17.9
         }
       ]
     },
@@ -5293,13 +5037,13 @@
       "descuento_pct": 49,
       "enlace": "https://www.zara.com/es/es/blazer-entallada-rayas-p07930598.html",
       "imagen": null,
-      "fecha_verificacion": "2026-12-17T09:40:00+01:00",
+      "fecha_verificacion": "2026-12-20T13:35:00+01:00",
       "disponibilidad": "no confirmada",
       "categoria": "moda",
       "tipo": "moda",
       "grupo": null,
       "motivo": null,
-      "ventaja": "Listado de Special Prices (Zara) 17/12/2026; tallas sin comprobar.",
+      "ventaja": "Listado de Special Prices (Zara) 20/12/2026; tallas sin comprobar.",
       "fecha_limite": "2027-01-07",
       "precio_desde": false,
       "ejemplo": false,
@@ -5314,6 +5058,10 @@
         },
         {
           "fecha": "2026-12-17",
+          "precio": 22.99
+        },
+        {
+          "fecha": "2026-12-20",
           "precio": 22.99
         }
       ],
@@ -5355,6 +5103,151 @@
         }
       ],
       "mostrada_antes": false
+    },
+    {
+      "id": "primor-flash-lancome-renergie-collagen-lift-xtend",
+      "producto": "Rénergie Collagen Lift-Xtend Cream",
+      "marca": "LANCÔME",
+      "formato": "50 ml",
+      "tienda": "Primor",
+      "precio_actual": 47.6,
+      "precio_anterior": 110.0,
+      "descuento_pct": -57,
+      "enlace": "https://www.primor.eu/es_es/lancome-renergie-collage-lift-xtend-cream-141334.html",
+      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/4/9/4936968887734_1_4686.jpg",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
+      "disponibilidad": "disponible",
+      "categoria": "cuidado-piel",
+      "tipo": "flash",
+      "grupo": null,
+      "motivo": null,
+      "ventaja": "Precio de la ficha de Primor (optionPrices, 21/12/2026) igual al del listado de ofertas flash.",
+      "fecha_limite": null,
+      "precio_desde": false,
+      "ejemplo": false,
+      "mostrada_antes": false,
+      "historial": [
+        {
+          "fecha": "2026-12-21",
+          "precio": 47.6
+        }
+      ]
+    },
+    {
+      "id": "primor-flash-lancome-lip-idole-butterglow",
+      "producto": "Lip Idôle Butterglow Bálsamo Hidratante con Color",
+      "marca": "LANCÔME",
+      "formato": "según tono",
+      "tienda": "Primor",
+      "precio_actual": 21.9,
+      "precio_anterior": 43.0,
+      "descuento_pct": -49,
+      "enlace": "https://www.primor.eu/es_es/lancome-lip-idole-butterglow-balsamo-hidratante-con-color-108729.html",
+      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/3/6/3614274169737_1_336a.jpg",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
+      "disponibilidad": "disponible",
+      "categoria": "maquillaje",
+      "tipo": "flash",
+      "grupo": null,
+      "motivo": null,
+      "ventaja": "Precio de la ficha de Primor (optionPrices, 21/12/2026) igual al del listado de ofertas flash.",
+      "fecha_limite": null,
+      "precio_desde": false,
+      "ejemplo": false,
+      "mostrada_antes": false,
+      "historial": [
+        {
+          "fecha": "2026-12-21",
+          "precio": 21.9
+        }
+      ]
+    },
+    {
+      "id": "primor-flash-clarins-velvet-cleansing-milk",
+      "producto": "Velvet Cleansing Milk Leche Desmaquillante",
+      "marca": "CLARINS",
+      "formato": "200 ml",
+      "tienda": "Primor",
+      "precio_actual": 18.04,
+      "precio_anterior": 33.5,
+      "descuento_pct": -46,
+      "enlace": "https://www.primor.eu/es_es/clarins-velvet-cleansing-milk-leche-desmaquillante-107979.html",
+      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/0/T/0TF19300_1_faea.jpg",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
+      "disponibilidad": "disponible",
+      "categoria": "cuidado-piel",
+      "tipo": "flash",
+      "grupo": null,
+      "motivo": null,
+      "ventaja": "Precio de la ficha de Primor (optionPrices, 21/12/2026) igual al del listado de ofertas flash.",
+      "fecha_limite": null,
+      "precio_desde": false,
+      "ejemplo": false,
+      "mostrada_antes": false,
+      "historial": [
+        {
+          "fecha": "2026-12-21",
+          "precio": 18.04
+        }
+      ]
+    },
+    {
+      "id": "primor-flash-clarins-ombre-4-couleurs",
+      "producto": "Ombre 4 Couleurs Paleta Sombras de Ojos 4 Colores",
+      "marca": "CLARINS",
+      "formato": "4 colores",
+      "tienda": "Primor",
+      "precio_actual": 31.81,
+      "precio_anterior": 59.0,
+      "descuento_pct": -46,
+      "enlace": "https://www.primor.eu/es_es/clarins-ombre-4-couleurs-paleta-sombras-de-ojos-4-colores-110477.html",
+      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/0/M/0MO20604_1_6043.jpg",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
+      "disponibilidad": "disponible",
+      "categoria": "maquillaje",
+      "tipo": "flash",
+      "grupo": null,
+      "motivo": null,
+      "ventaja": "Precio de la ficha de Primor (optionPrices, 21/12/2026) igual al del listado de ofertas flash.",
+      "fecha_limite": null,
+      "precio_desde": false,
+      "ejemplo": false,
+      "mostrada_antes": false,
+      "historial": [
+        {
+          "fecha": "2026-12-21",
+          "precio": 31.81
+        }
+      ]
+    },
+    {
+      "id": "primor-flash-collistar-twist-balsamo-labial",
+      "producto": "Twist Bálsamo Labial con Brillo",
+      "marca": "COLLISTAR",
+      "formato": "ver ficha",
+      "tienda": "Primor",
+      "precio_actual": 14.9,
+      "precio_anterior": 27.0,
+      "descuento_pct": -45,
+      "enlace": "https://www.primor.eu/es_es/collistar-twist-balsamo-labial-con-brillo-117384.html",
+      "imagen": "https://cdn2.primor.eu/media/catalog/product/cache/03a279960917fbea0ccab05a2f947fc9/8/0/8015150002738_01_8077.jpg",
+      "fecha_verificacion": "2026-12-21T09:25:00+01:00",
+      "disponibilidad": "disponible",
+      "categoria": "maquillaje",
+      "tipo": "flash",
+      "grupo": null,
+      "motivo": null,
+      "ventaja": "Precio de la ficha de Primor (optionPrices, 21/12/2026) igual al del listado de ofertas flash.",
+      "fecha_limite": null,
+      "precio_desde": false,
+      "ejemplo": false,
+      "mostrada_antes": false,
+      "historial": [
+        {
+          "fecha": "2026-12-21",
+          "precio": 14.9
+        }
+      ]
     }
   ]
 }
